@@ -1,0 +1,97 @@
+╭─ bonne-annee · v1.0.0 ───────────────────────────────╮
+│            ####   ###  #   # #   # #####             │
+│            #   # #   # ##  # ##  # #                 │
+│            ####  #   # # # # # # # ####              │
+│            #   # #   # #  ## #  ## #                 │
+│            ####   ###  #   # #   # #####             │
+│                                                      │
+│              #   #   # #   # ##### #####             │
+│             # #  ##  # ##  # #     #                 │
+│            ##### # # # # # # ####  ####              │
+│            #   # #  ## #  ## #     #                 │
+│            #   # #   # #   # ##### #####             │
+│                                                      │
+│                ###   ###   ###  #####                │
+│               #   # #   # #   #     #                │
+│                  #  # # #    #     #                 │
+│                 #   #   #   #     #                  │
+│               #####  ###  #####   #                  │
+│                                                      │
+│                    Bonne année !                     │
+│                       Français                       │
+│                                                      │
+│ ▸ AUTOUR DU MONDE  — 61 autres langues               │
+│                                                      │
+│   EN   Happy New Year!   Anglais                     │
+│   ES   ¡Feliz Año Nuevo!   Espagnol                  │
+│   CA   Bon any nou!   Catalan                        │
+│   PT   Feliz Ano Novo!   Portugais                   │
+│   IT   Buon Anno!   Italien                          │
+│   DE   Frohes neues Jahr!   Allemand                 │
+│   NL   Gelukkig Nieuwjaar!   Néerlandais             │
+│   SV   Gott nytt år!   Suédois                       │
+│   NO   Godt nyttår!   Norvégien                      │
+│   DA   Godt nytår!   Danois                          │
+│   FI   Hyvää uutta vuotta!   Finnois                 │
+│   IS   Gleðilegt nýtt ár!   Islandais                │
+│   GA   Athbhliain faoi mhaise duit!   Irlandais      │
+│   CY   Blwyddyn Newydd Dda!   Gallois                │
+│   EU   Urte berri on!   Basque                       │
+│   GL   Feliz Ano Novo!   Galicien                    │
+│   MT   Is-Sena t-Tajba!   Maltais                    │
+│   PL   Szczęśliwego Nowego Roku!   Polonais          │
+│   CS   Šťastný nový rok!   Tchèque                   │
+│   SK   Šťastný nový rok!   Slovaque                  │
+│   HU   Boldog új évet!   Hongrois                    │
+│   RO   La mulți ani!   Roumain                       │
+│   EL   Καλή Χρονιά!   Grec                           │
+│   TR   Yeni Yılınız Kutlu Olsun!   Turc              │
+│   SQ   Gëzuar Vitin e Ri!   Albanais                 │
+│   SR   Срећна Нова година!   Serbe                   │
+│   HR   Sretna Nova godina!   Croate                  │
+│   SL   Srečno novo leto!   Slovène                   │
+│   BG   Честита Нова година!   Bulgare                │
+│   MK   Среќна Нова Година!   Macédonien              │
+│   RU   С Новым годом!   Russe                        │
+│   UK   З Новим роком!   Ukrainien                    │
+│   BE   З Новым годам!   Biélorusse                   │
+│   ET   Head uut aastat!   Estonien                   │
+│   LV   Laimīgu Jauno gadu!   Letton                  │
+│   LT   Laimingų Naujųjų metų!   Lituanien            │
+│   KA   გილოცავთ ახალ წელს!   Géorgien                │
+│   HY   Շնորհավոր Նոր տարի!   Arménien                │
+│   AZ   Yeni iliniz mübarək!   Azéri                  │
+│   KK   Жаңа жыл құтты болсын!   Kazakh               │
+│   UZ   Yangi yilingiz qutlug' bo'lsin!   Ouzbek      │
+│   MN   Шинэ жилийн баярын мэнд хүргэе!   Mongol      │
+│   JA   明けましておめでとうございます！   Japonais   │
+│   ZH   新年快乐！   Chinois                          │
+│   KO   새해 복 많이 받으세요!   Coréen               │
+│   VI   Chúc mừng năm mới!   Vietnamien               │
+│   TH   สวัสดีปีใหม่!   Thaï                              │
+│   ID   Selamat Tahun Baru!   Indonésien              │
+│   MS   Selamat Tahun Baru!   Malais                  │
+│   TL   Manigong bagong taon!   Filipino              │
+│   HI   नव वर्ष की शुभकामनाएँ!   Hindi                   │
+│   BN   শুভ নববর্ষ!   Bengali                           │
+│   TA   புத்தாண்டு வாழ்த்துக்கள்!   Tamoul                  │
+│   AR   كل عام وأنتم بخير!   Arabe                    │
+│   HE   שנה טובה!   Hébreu                            │
+│   FA   سال نو مبارک!   Persan                        │
+│   SW   Heri ya Mwaka Mpya!   Swahili                 │
+│   AM   መልካም አዲስ ዓመት!   Amharique                     │
+│   YO   E ku odun, e ku iyedun!   Yoruba              │
+│   ZU   Unyaka omusha omuhle!   Zoulou                │
+│   HA   Barka da sabuwar shekara!   Haoussa           │
+│                                                      │
+│ $ fortune --dev                                      │
+│   « 2027 : zéro bug en production. (Cette            │
+│     prédiction n'engage que moi.) »                  │
+│                                                      │
+│ ▸ COMPTE À REBOURS                                   │
+│                                                      │
+│   Temps restant : 00:00:30                           │
+│   Objectif : 1er janvier 2027 · 00:00, heure locale  │
+│                                                      │
+│   bonne-annee --countdown · --list-langs · --help    │
+╰──────────────────────────────────────────────────────╯

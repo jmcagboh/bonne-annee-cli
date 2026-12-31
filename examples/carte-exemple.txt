@@ -1,0 +1,43 @@
+╭─ bonne-annee · v1.0.0 ───────────────────────────────╮
+│            ####   ###  #   # #   # #####             │
+│            #   # #   # ##  # ##  # #                 │
+│            ####  #   # # # # # # # ####              │
+│            #   # #   # #  ## #  ## #                 │
+│            ####   ###  #   # #   # #####             │
+│                                                      │
+│              #   #   # #   # ##### #####             │
+│             # #  ##  # ##  # #     #                 │
+│            ##### # # # # # # ####  ####              │
+│            #   # #  ## #  ## #     #                 │
+│            #   # #   # #   # ##### #####             │
+│                                                      │
+│                ###   ###   ###  #####                │
+│               #   # #   # #   #     #                │
+│                  #  # # #    #     #                 │
+│                 #   #   #   #     #                  │
+│               #####  ###  #####   #                  │
+│                                                      │
+│                    Bonne année !                     │
+│                       Français                       │
+│     ✦ Pour Toi et tous ceux qui te sont chers ✦      │
+│                                                      │
+│ ▸ AUTOUR DU MONDE  — 6 autres langues                │
+│                                                      │
+│   HR   Sretna Nova godina!   Croate                  │
+│   NL   Gelukkig Nieuwjaar!   Néerlandais             │
+│   JA   明けましておめでとうございます！   Japonais   │
+│   BG   Честита Нова година!   Bulgare                │
+│   BN   শুভ নববর্ষ!   Bengali                           │
+│   KA   გილოცავთ ახალ წელს!   Géorgien                │
+│                                                      │
+│ $ fortune --dev                                      │
+│   « Que 2027 soit aussi fluide qu'un `git merge`     │
+│     sans conflit un vendredi après-midi. »           │
+│                                                      │
+│ ▸ COMPTE À REBOURS                                   │
+│                                                      │
+│   Temps restant : 00:00:30                           │
+│   Objectif : 1er janvier 2027 · 00:00, heure locale  │
+│                                                      │
+│   bonne-annee --countdown · --list-langs · --help    │
+╰──────────────────────────────────────────────────────╯

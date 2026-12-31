@@ -1,0 +1,5 @@
+node_modules/
+*.log
+demo-capture.txt
+color-check.txt
+.DS_Store
