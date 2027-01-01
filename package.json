@@ -1,29 +1,53 @@
 {
   "name": "bonne-annee-cli",
   "version": "1.0.0",
-  "description": "Un générateur de vœux de bonne année multilingue pour les développeurs : carte ASCII, 60+ langues, blagues de dev et compte à rebours.",
+  "description": "Un générateur de vœux de bonne année multilingue pour les développeurs : carte ASCII, 62 langues, blagues de dev et compte à rebours.",
   "type": "module",
   "bin": {
     "bonne-annee": "bin/bonne-annee.js",
+    "bonne-annee-cli": "bin/bonne-annee.js",
     "ba": "bin/bonne-annee.js"
   },
   "scripts": {
     "start": "node bin/bonne-annee.js",
     "test": "node --test",
-    "example": "node scripts/generate-example.mjs"
+    "example": "node scripts/generate-example.mjs",
+    "prepublishOnly": "npm test"
   },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "LICENSE",
+    "README.md"
+  ],
   "engines": {
     "node": ">=18"
   },
   "keywords": [
     "new-year",
     "bonne-annee",
+    "happy-new-year",
     "greeting",
+    "wishes",
     "cli",
     "countdown",
     "multilingual",
-    "dev"
+    "ascii-art",
+    "developer",
+    "dev-jokes"
   ],
-  "author": "Toi",
-  "license": "MIT"
+  "author": "Charbel AGBOH (jmcagboh) <jmcagbohcharnel@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jmcagboh/bonne-annee-cli.git"
+  },
+  "homepage": "https://github.com/jmcagboh/bonne-annee-cli#readme",
+  "bugs": {
+    "url": "https://github.com/jmcagboh/bonne-annee-cli/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
 }

@@ -1,5 +1,6 @@
 node_modules/
 *.log
+*.tgz
 demo-capture.txt
 color-check.txt
 .DS_Store
